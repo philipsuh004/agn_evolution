@@ -1,0 +1,21 @@
+# GitHub language detection
+
+# Mark Jupyter notebooks as Python for language statistics
+*.ipynb linguist-language=Python
+
+# Exclude data files from language statistics
+*.fits linguist-vendored
+*.dat linguist-vendored
+*.rtf linguist-vendored
+*.csv linguist-vendored
+*.txt linguist-vendored
+
+# Include Python files in language statistics
+*.py linguist-language=Python
+
+# Normalize line endings
+*.py text eol=lf
+*.ipynb text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
